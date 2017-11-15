@@ -1,8 +1,6 @@
-
-## How to test
-* Point a single machine to use the caching server by setting the DNS server IP to the caching server IP.
+* Point a single machine to the caching server by setting its network config DNS IP to the caching server IP.
 * Flush the DNS cache (use `ipconfig /flushdns` on Windows)
-* Test DNS using `nslookup`:
+* Test DNS using `nslookup` (Windows example):
     ```
     C:\Users\Ryan> nslookup steampowered.com
     Server:  UnKnown
