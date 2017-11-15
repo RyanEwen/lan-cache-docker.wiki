@@ -26,7 +26,7 @@
 
     The containers will start up automatically at each boot, unless manually stopped.
 
-1. Test (optional but recommended). See `How to test` below.
+1. Test (optional but recommended). See [How to test](https://github.com/RyanEwen/lan-cache-docker/wiki/How-to-test).
 
 1. Direct traffic to the caching server:
     * Set your router to use your caching server IP for DNS.
