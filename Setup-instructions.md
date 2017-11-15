@@ -28,6 +28,7 @@
 
 1. Test (optional but recommended). See [How to test](https://github.com/RyanEwen/lan-cache-docker/wiki/How-to-test).
 
-1. Direct traffic to the caching server:
-    * Configure your router to use your caching server IP for DNS.
-    Some routers allow you to change the DNS server IPs on the WAN settings page. Failing that, check the LAN settings page. You can also point machines directly to the caching server individually by changing their individual DNS settings instead.
+1. Direct network traffic to your cache server:
+    * Configure your router to use the cache server as a DNS server.
+    Some routers have this setting on WAN settings page. Failing that, check the LAN settings page.
+    * Alternatively you can configure individual machines by changing the DNS server address in their network settings.
