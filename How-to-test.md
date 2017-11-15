@@ -2,7 +2,7 @@
 * Flush the DNS cache (use `ipconfig /flushdns` on Windows)
 * Run a DNS lookup of an address that **isn't** to be cached using `nslookup` (Windows example):
     ```
-    C:\Users\Ryan>nslookup google.ca
+    C:\Users\Ryan> nslookup google.ca
     Server:  UnKnown
     Address:  192.168.100.205
     
