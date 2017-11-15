@@ -1,4 +1,4 @@
-* Configuring a separate machine to use the cache server as a DNS server.
+* Configure a separate machine to use the cache server as a DNS server.
 * Flush the DNS cache (use `ipconfig /flushdns` on Windows)
 * Run a DNS lookup of an address that **isn't** to be cached using `nslookup` (Windows example):
     ```
