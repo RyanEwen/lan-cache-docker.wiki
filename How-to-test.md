@@ -1,4 +1,4 @@
-* Point a single machine to the caching server by setting its network config DNS IP to the caching server IP.
+* Point a single machine to the caching server by setting its network config to use the caching server IP for DNS.
 * Flush the DNS cache (use `ipconfig /flushdns` on Windows)
 * Test DNS using `nslookup` (Windows example):
     ```
@@ -25,8 +25,8 @@
     You should see your caching server IP listed twice this time. The caching machine handles the DNS request as well as the caching that URL, so the caching machine IP is returned.
 
 * Test caching by downloading a game and watching the logs and cache directories:
-    * Use `ll data/logs/` from the caching machine to check if the logs are filling up. You should see sizes increase as traffic is handled.
-    * Use `du -h -d 1 data/cache` from the caching machine to see the actual size of each cache.
-    * If you don't see anything being logged or cached, then most likely the service uses SSL and is being passed-through sniproxy and not cached, or the URLs aren't setup correctly.
+    * Use `ll data/logs/` repeatedly from the caching machine to check if the logs are filling up. You should see sizes increase as traffic is handled.
+    * Use `du -h -d 1 data/cache` repeatedly from the caching machine to see the actual size of each cache.
+    * If you don't see anything being logged or cached, then most likely the service uses SSL and is being passed-through sniproxy and not cached, or the URLs aren't setup correctly in the conf files.
 
 * Uninstall and redownload the game. You should see it download much quicker this time, without much (if any) internet traffic.
