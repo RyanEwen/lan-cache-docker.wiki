@@ -1,4 +1,3 @@
-## Quick Start (Linux)
 1. Install Docker if you don't have it:
 
     ```
