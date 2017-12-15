@@ -7,7 +7,8 @@
 
 1. Install Docker Compose if you don't have it:
     ```
-    sudo curl -o /usr/local/bin/docker-compose -L "https://github.com/docker/compose/releases/download/1.15.0/docker-compose-$(uname -s)-$(uname -m)"
+    latest_compose_url=$(curl -s -L https://github.com/docker/compose/releases/latest | egrep -o "/docker/compose/releases/download/[0-9\.]*/docker-compose-$(uname -s)-$(uname -m)")
+    sudo curl -o /usr/local/bin/docker-compose -L "http://www.github.com$latest_compose_url"
     sudo chmod +x /usr/local/bin/docker-compose
     ```
 
