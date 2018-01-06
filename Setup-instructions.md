@@ -2,14 +2,16 @@
 
     ```
     curl -sSL https://get.docker.com | sudo bash
-    sudo usermod -aG docker your-user
+    sudo usermod -aG docker $USER
     ```
 
 1. Install Docker Compose if you don't have it:
     ```
-    latest_compose_url=$(curl -s -L https://github.com/docker/compose/releases/latest | egrep -o "/docker/compose/releases/download/[0-9\.]*/docker-compose-$(uname -s)-$(uname -m)")
-    sudo curl -o /usr/local/bin/docker-compose -L "http://www.github.com$latest_compose_url"
+    COMPOSE_VER=$(curl -s -o /dev/null -I -w "%{redirect_url}\n" https://github.com/docker/compose/releases/latest | grep -oP "[0-9]+(\.[0-9]+)+$")
+    sudo curl -o /usr/local/bin/docker-compose -L http://github.com/docker/compose/releases/download/$COMPOSE_VER/docker-compose-$(uname -s)-$(uname -m)
     sudo chmod +x /usr/local/bin/docker-compose
+    sudo curl -L https://raw.githubusercontent.com/docker/compose/master/contrib/completion/bash/docker-compose -o /etc/bash_completion.d/docker-compose
+  
     ```
 
 1. Clone this repo onto a volume with lots of storage space:
