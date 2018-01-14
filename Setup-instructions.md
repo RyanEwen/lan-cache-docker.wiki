@@ -24,7 +24,7 @@
 
     ```
     cd lan-cache-docker
-    docker-compose up -d
+    docker-compose up -d --build
     ```
 
     The containers will start up automatically at each boot, unless manually stopped.
