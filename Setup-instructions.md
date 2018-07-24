@@ -20,12 +20,12 @@
     git clone https://github.com/RyanEwen/lan-cache-docker.git
     ```
 
-1. Check for and disable or reconfigure any existing services that listen on port 53, 80, or 443. To check:
+1. Check for and handle (disable or reconfigure) existing services that listen on port 53, 80, or 443. To check:
 
     ```
     netstat -plnt
     ```
-    How to handle any services you might find will depend on your use case. For cases where systemd-resolved is already listening on port 53, you may find the first answer at https://unix.stackexchange.com/questions/304050/how-to-avoid-conflicts-between-dnsmasq-and-systemd-resolved useful.
+    How to handle any services you might find will depend on your use case. For cases where systemd-resolved is already listening on port 53 (i.e. Ubuntu 18.04 Server), a solution is described here: https://unix.stackexchange.com/a/358485/298673.
 
 1. Build docker images and spawn container instances:
 
