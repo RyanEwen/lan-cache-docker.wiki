@@ -3,8 +3,7 @@
 1. Update the approriate NGINX conf (`data/conf/<relevant-service>.nginx.conf`) with the same URLs to cache.
 1. Recreate the containers to pull in the changed conf files (doesn't remove cache or rebuild the docker images):
     ```
-    docker-compose down
-    docker-compose up -d
+    docker-compose up -d --force-recreate
     ```
 
 ## Adding a new service to cache
@@ -13,6 +12,5 @@
 1. Create a new cache subdirectory (`data/cache/<new-service>`) with a `.gitignore` file and make sure the `proxy_cache_path` setting in your new NGINX conf matches.
 1. Recreate the containers to pull in the changed conf files (doesn't remove cache or rebuild the docker images):
     ```
-    docker-compose down
-    docker-compose up -d
+    docker-compose up -d --force-recreate
     ```
